@@ -1,7 +1,7 @@
 ---
 title: "Time as a Signal: Hunting Coordinated Abuse in Open Source Ecosystems"
 short_title: "Time as a Signal"
-date: 2026-12-21 12:00:00 +0000
+date: 2026-12-26 18:04:00 +0000
 categories: [GitHub Investigations]
 tags: [Threat Hunting, Temporal Analysis]
 image:
